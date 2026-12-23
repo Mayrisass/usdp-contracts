@@ -39,7 +39,7 @@
     "chai": "^4.2.0",
     "dotenv": "^16.4.1",
     "eth-sig-util": "^3.0.0",
-    "hardhat": "^2.19.5",
+    "hardhat": "^2.30.0",
     "hardhat-contract-sizer": "^2.10.0",
     "hardhat-gas-reporter": "^1.0.8",
     "prettier": "^3.2.5",
